@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>🌋 Horn of Africa Explorer | Ethiopia • Somalia • Eritrea • Djibouti</title>
+    <meta name="description" content="Complete travel guide to the Horn of Africa: Lalibela rock churches, Danakil Depression, Erta Ale lava lake, ancient Aksumite Empire, Ethiopian cuisine, visas, and tour planning.">
+    <meta name="keywords" content="Horn of Africa, Ethiopia travel, Lalibela, Danakil Depression, Erta Ale, Aksum, Somali peninsula, Ethiopian coffee, Addis Ababa">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #faf5e8;
+            color: #2c2b28;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #8B2500 0%, #C0392B 100%);
+            color: white;
+            padding: 48px 0 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: "🌋🦁⛪";
+            position: absolute;
+            bottom: 0;
+            right: 20px;
+            font-size: 80px;
+            opacity: 0.12;
+            pointer-events: none;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            margin-top: 16px;
+        }
+
+        /* Navigation */
+        .main-nav {
+            background: #2c1a0e;
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            padding: 12px 20px;
+        }
+
+        .nav-btn {
+            background: transparent;
+            border: none;
+            color: #e0d6c8;
+            padding: 8px 14px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 500;
+            border-radius: 40px;
+            transition: all 0.25s ease;
+        }
+
+        .nav-btn:hover {
+            background: #c0392b;
+            color: white;
+        }
+
+        .nav-btn.active {
+            background: #e67e22;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Sections */
+        .section {
+            display: none;
+            padding: 48px 0;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 28px;
+            color: #8B2500;
+            border-left: 5px solid #e67e22;
+            padding-left: 20px;
+        }
+
+        h3 {
+            color: #a0522d;
+            margin: 16px 0 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+            transition: transform 0.25s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-content {
+            padding: 22px;
+        }
+
+        .card h3 {
+            font-size: 1.3rem;
+            color: #8B2500;
+            margin-bottom: 6px;
+        }
+
+        .info-box {
+            background: white;
+            border-radius: 20px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+
+        .info-box ul {
+            padding-left: 24px;
+            margin: 12px 0;
+        }
+
+        .info-box li {
+            margin: 8px 0;
+        }
+
+        .visa-card {
+            background: #fef7e0;
+            border-left: 4px solid #e67e22;
+            padding: 20px;
+            border-radius: 16px;
+            margin-bottom: 20px;
+        }
+
+        .health-notice {
+            background: #fff1f0;
+            border-left: 4px solid #dc3545;
+            padding: 22px;
+            border-radius: 16px;
+            margin-top: 24px;
+        }
+
+        .hotel-card {
+            background: #f0e6d8;
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+
+        .hotel-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #8B2500;
+        }
+
+        .price {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .itinerary-day {
+            background: #fef4e8;
+            padding: 16px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            border-left: 3px solid #e67e22;
+        }
+
+        .itinerary-day strong {
+            color: #8B2500;
+        }
+
+        .photo-tip {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            border-radius: 16px;
+            margin-top: 20px;
+        }
+
+        .photo-tip h4 {
+            color: #f39c12;
+        }
+
+        .inquiry-form {
+            background: white;
+            padding: 32px;
+            border-radius: 24px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .inquiry-form input, .inquiry-form select, .inquiry-form textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+
+        .inquiry-form button {
+            background: #8B2500;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 40px;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.2s;
+        }
+
+        .inquiry-form button:hover {
+            background: #e67e22;
+        }
+
+        .message {
+            margin-top: 20px;
+            padding: 14px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .message.success {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .budget-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .budget-table td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .budget-table td:first-child {
+            font-weight: bold;
+            width: 50%;
+        }
+
+        footer {
+            background: #2c1a0e;
+            color: #aaa;
+            text-align: center;
+            padding: 32px 0;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 0 16px; }
+            header h1 { font-size: 1.8rem; }
+            .nav-btn { padding: 5px 10px; font-size: 0.7rem; }
+            h2 { font-size: 1.5rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>🌋 Horn of Africa Explorer</h1>
+        <p>Ethiopia • Somalia • Eritrea • Djibouti — Ancient Empires • Active Volcanoes • Rock Churches</p>
+        <div class="badge">🏛️ Aksumite Empire | ⛪ Lalibela | 🌋 Danakil Depression | ☕ Birthplace of Coffee</div>
+    </div>
+</header>
+
+<nav class="main-nav">
+    <div class="nav-container">
+        <button class="nav-btn active" data-section="countries">🌍 4 Nations</button>
+        <button class="nav-btn" data-section="lalibela">⛪ Lalibela Churches</button>
+        <button class="nav-btn" data-section="danakil">🌋 Danakil Depression</button>
+        <button class="nav-btn" data-section="itinerary">🗺️ 3-Day Desert Tour</button>
+        <button class="nav-btn" data-section="visa">🛂 Visas & Health</button>
+        <button class="nav-btn" data-section="hotels">🏨 Hotels & Flights</button>
+        <button class="nav-btn" data-section="packing">🎒 Packing & Photo</button>
+        <button class="nav-btn" data-section="budget">💰 Budget & Recipes</button>
+        <button class="nav-btn" data-section="inquiry">📝 Book Tour</button>
+    </div>
+</nav>
+
+<main class="container">
+    <!-- COUNTRIES SECTION -->
+    <section id="countries-section" class="section active">
+        <h2>🌍 The Horn of Africa Nations</h2>
+        <div class="grid" id="countries-grid"></div>
+        <div class="health-notice" style="margin-top: 30px; background: #e8f5e9;">
+            🌟 <strong>Strategic Importance:</strong> The Horn sits at the Bab-el-Mandeb Strait, controlling access to the Red Sea and Suez Canal. Major global powers (US, China, France) maintain military bases in Djibouti.
+        </div>
+    </section>
+
+    <!-- LALIBELA SECTION -->
+    <section id="lalibela-section" class="section">
+        <h2>⛪ Rock-Hewn Churches of Lalibela</h2>
+        <div class="info-box">
+            <h3>🏛️ The "New Jerusalem" — 12th Century Marvel</h3>
+            <p>Commissioned by King Gebre Meskel Lalibela of the Zagwe dynasty after Muslim conquests halted pilgrimages to the Holy Land. These 11 monolithic churches were carved from living volcanic rock from the top down—not built with mortar.</p>
+            <p><strong>Masterpiece: Bete Giyorgis (Church of St. George)</strong> — Carved in the shape of a perfect Greek cross, dropping 30 meters into a sunken courtyard. Legend says angels worked alongside human laborers at night.</p>
+        </div>
+        <div class="grid">
+            <div class="card"><div class="card-content"><h3>🏛️ Bete Maryam</h3><p>House of Mary — Features ancient frescoes and houses precious processional crosses.</p></div></div>
+            <div class="card"><div class="card-content"><h3>🎵 Acoustic Tuning</h3><p>Interiors engineered as musical instruments — arches amplify chanting without echo.</p></div></div>
+            <div class="card"><div class="card-content"><h3>🕯️ Living Heritage</h3><p>Active worship site since 1200s. White-robed pilgrims fill courtyards during Genna (Ethiopian Christmas, Jan 7).</p></div></div>
+        </div>
+        <div class="visa-card">
+            <h3>📅 Major Festivals</h3>
+            <p><strong>Genna (Jan 7):</strong> Ethiopian Christmas — King Lalibela's birthday. Priests chant atop cliffs with kebero drums.<br>
+            <strong>Timkat (mid-Jan):</strong> Epiphany — Replicas of Ark of the Covenant processed to water for baptismal blessing.</p>
+        </div>
+    </section>
+
+    <!-- DANAKIL SECTION -->
+    <section id="danakil-section" class="section">
+        <h2>🌋 Danakil Depression — The Hottest Place on Earth</h2>
+        <div class="info-box">
+            <h3>🔥 Extreme Environment</h3>
+            <p>120m below sea level. Temperatures regularly exceed 45°C (113°F). Known as the "Gateway to Hell" — a tectonic junction where the African continent is ripping apart.</p>
+        </div>
+        <div class="grid">
+            <div class="card"><div class="card-content"><h3>🎨 Dallol Volcano</h3><p>Neon-yellow, green, and white acidic hydrothermal pools — boiling sulfur, iron, and toxic gases.</p></div></div>
+            <div class="card"><div class="card-content"><h3>🌋 Erta Ale</h3><p>World's longest-running permanent lava lake. Trek at night to see molten rock churning 30m below.</p></div></div>
+            <div class="card"><div class="card-content"><h3>🐪 Salt Miners</h3><p>Afar nomads manually chop salt blocks, loading camel caravans for desert trade.</p></div></div>
+        </div>
+        <div class="health-notice">
+            <h3>⚠️ Safety Requirements</h3>
+            <p>Mandatory armed military escort + local Afar guides. Book only through licensed tour operators in Semera or Mekele.</p>
+        </div>
+    </section>
+
+    <!-- 3-DAY ITINERARY -->
+    <section id="itinerary-section" class="section">
+        <h2>🗺️ 3-Day Danakil Expedition (via Semera)</h2>
+        <div class="itinerary-day"><strong>Day 1 — Semera to Hamed Ela:</strong> Land at Semera Airport (9AM). Drive to Lake Afdera (floating on hyper-saline lake). Sunset over Lake Asale salt flats. Open-air camping.</div>
+        <div class="itinerary-day"><strong>Day 2 — Dallol to Erta Ale:</strong> Sunrise at Dallol's neon hydrothermal pools. See Afar camel caravans. Afternoon drive across lava fields. Night trek up Erta Ale — watch lava lake glow. Camp on caldera rim.</div>
+        <div class="itinerary-day"><strong>Day 3 — Descent to Semera:</strong> Sunrise at crater rim. Descend volcano. Drive back to Semera Airport for afternoon flight to Addis Ababa.</div>
+        <div class="visa-card">
+            <h3>✈️ Current Flight Note</h3>
+            <p>Flights to Mekele temporarily suspended. Tours now launch from <strong>Semera Airport (SMX)</strong> — Ethiopian Airlines daily morning flights from Addis Ababa (~$300-360 round-trip).</p>
+        </div>
+    </section>
+
+    <!-- VISA SECTION -->
+    <section id="visa-section" class="section">
+        <h2>🛂 Ethiopia Entry Requirements</h2>
+        <div class="visa-card"><h3>🇪🇹 e-Visa (Official Portal: evisa.gov.et)</h3><p><strong>30-Day Single Entry:</strong> $62 USD | <strong>90-Day Single Entry:</strong> $152 USD<br>Processing: 3 business days. Passport valid 6+ months.<br>⚠️ Kenyans & Djiboutians: Visa-free for 90 days.</p></div>
+        <div class="visa-card"><h3>💉 Health Requirements</h3><p><strong>YELLOW FEVER CERTIFICATE MANDATORY</strong> — Required for entry, especially if arriving from endemic countries. No certificate = vaccination at border or denied entry.<br>💊 Malaria prophylaxis recommended for Danakil/Afar region.</p></div>
+        <div class="visa-card"><h3>💰 Currency Rules</h3><p>Maximum $3,000 USD foreign cash without declaration. Declare larger amounts at customs — keep receipt for exit.</p></div>
+    </section>
+
+    <!-- HOTELS & FLIGHTS -->
+    <section id="hotels-section" class="section">
+        <h2>🏨 Semera Hotels & Flight Info</h2>
+        <div class="hotel-card"><span class="hotel-name">🏨 LEVA Afar Semera Resort</span><br>⭐ Premium oasis — A/C rooms, spa, breakfast included.<br><span class="price">~$50-63/night</span></div>
+        <div class="hotel-card"><span class="hotel-name">🏨 Ruftana Hotel</span><br>⭐ Highly rated — Excellent A/C, mini-fridge, great restaurant.<br><span class="price">~$45/night</span></div>
+        <div class="hotel-card"><span class="hotel-name">🏨 Dini Hotel</span><br>⭐ Modern 3-bedroom suites — Free WiFi, 24hr reception, terrace garden.<br><span class="price">~$40/night</span></div>
+        <div class="info-box">
+            <h3>✈️ Flights Nairobi (NBO) → Addis Ababa (ADD) → Semera (SMX)</h3>
+            <p><strong>NBO→ADD:</strong> Ethiopian Airlines 3-4 daily flights (2hrs 5min). ~$350-450 round-trip.<br>
+            <strong>ADD→SMX:</strong> Daily morning flights (1hr 35min). ~$300-360 round-trip.<br>
+            <strong>Connection Tip:</strong> Book morning NBO flight → arrive ADD midday → catch 2:05PM ET260 to Semera.</p>
+        </div>
+    </section>
+
+    <!-- PACKING & PHOTO -->
+    <section id="packing-section" class="section">
+        <h2>🎒 Danakil Packing Checklist</h2>
+        <div class="info-box">
+            <ul>
+                <li>✅ Sturdy closed-toe hiking boots (sharp basalt rock)</li>
+                <li>✅ Lightweight long sleeves + wide-brim hat + UV sunglasses</li>
+                <li>✅ Warm fleece (desert nights are cold after sunset)</li>
+                <li>✅ High-lumen headlamp with extra batteries (night volcano trek)</li>
+                <li>✅ Heavy-duty power bank (NO electricity in desert)</li>
+                <li>✅ SPF 50+ sunscreen + lip balm + electrolyte powders</li>
+                <li>✅ Wet wipes (no showers at camps)</li>
+                <li>✅ Bandana to soak in water (protect from sulfur fumes)</li>
+            </ul>
+        </div>
+        <div class="photo-tip">
+            <h4>📸 Photography Guide — Erta Ale Lava Lake</h4>
+            <p><strong>Gear:</strong> Sturdy tripod, fast wide-angle lens (f/1.4-f/2.8), lens cleaning kit, UV filter.<br>
+            <strong>Settings (Manual Mode):</strong> Aperture f/2.8 | ISO 800-1600 | Shutter 2-8 seconds | Shoot RAW.<br>
+            <strong>Tip:</strong> Turn off Autofocus — manually focus on bright lava glow using Live View.</p>
+        </div>
+    </section>
+
+    <!-- BUDGET & RECIPES -->
+    <section id="budget-section" class="section">
+        <h2>💰 Trip Budget & Ethiopian Recipes</h2>
+        <div class="info-box">
+            <h3>💵 Estimated 7-Day Trip Cost (Per Person, Mid-Range)</h3>
+            <table class="budget-table">
+                <tr><td>Flights (NBO→ADD→SMX round-trip)</td><td>$850 – $1,000</td></tr>
+                <tr><td>3-Day Danakil Tour (all-inclusive)</td><td>$450 – $600</td></tr>
+                <tr><td>Accommodation (4 nights)</td><td>$180 – $250</td></tr>
+                <tr><td>Ethiopian e-Visa</td><td>$62</td></tr>
+                <tr><td>Food & Incidentals</td><td>$150 – $200</td></tr>
+                <tr style="font-weight:bold; background:#f0e6d8;"><td>Total (excl. international)</td><td>$1,692 – $2,112</td></tr>
+            </table>
+        </div>
+        <div class="info-box">
+            <h3>🍛 Traditional Ethiopian Recipes</h3>
+            <p><strong>Berbere Spice Blend:</strong> Paprika, cayenne, garlic, ginger, coriander, fenugreek, cardamom, cinnamon, cloves.<br>
+            <strong>Misir Wat (Red Lentil Stew):</strong> Sauté onions, add Berbere + oil, stir in red lentils, tomato puree, water. Simmer 25 min.</p>
+            <p><strong>☕ Coffee Ceremony:</strong> Raw beans roasted over coals → ground by hand → brewed in Jebena clay pot. Served in 3 rounds: Abol, Tona, Baraka (blessing).</p>
+        </div>
+    </section>
+
+    <!-- INQUIRY FORM -->
+    <section id="inquiry-section" class="section">
+        <h2>📝 Book Your Danakil Expedition</h2>
+        <div class="inquiry-form">
+            <form id="inquiry-form">
+                <div class="form-group"><input type="text" id="inquiry-name" placeholder="Full Name" required></div>
+                <div class="form-group"><input type="email" id="inquiry-email" placeholder="Email Address" required></div>
+                <div class="form-group">
+                    <select id="inquiry-tour">
+                        <option value="3day" selected>3-Day Danakil (Semera → Dallol → Erta Ale)</option>
+                        <option value="5day">5-Day Danakil + Lalibela Combo</option>
+                        <option value="7day">7-Day Complete Horn Circuit</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <select id="inquiry-budget">
+                        <option value="budget">Budget (~$450-550)</option>
+                        <option value="mid" selected>Mid-Range (~$550-700)</option>
+                        <option value="luxury">Luxury (~$800+)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="inquiry-notes" placeholder="Special requests: private tour, photography focus, dietary needs, add Lalibela..."></textarea>
+                </div>
+                <button type="submit">📧 Send to Tour Operator (Ethio Danakil Tours)</button>
+            </form>
+            <div id="inquiry-message"></div>
+            <p style="font-size:0.8rem; margin-top:16px; text-align:center;">✅ Licensed local operators with mandatory military escorts. Response within 24h with custom quote.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 Horn of Africa Explorer — Ancient Lands • Active Volcanoes • Living History</p>
+        <p>🌍 Ethiopia | Somalia | Eritrea | Djibouti — Cradle of the Aksumite Empire</p>
+    </div>
+</footer>
+
+<script>
+    const hornCountries = [
+        { name: "Ethiopia", capital: "Addis Ababa", highlights: "Lalibela rock churches, Danakil Depression, Aksum obelisks, coffee birthplace", size: "Largest & most populous" },
+        { name: "Somalia", capital: "Mogadishu", highlights: "Longest African coastline, historic maritime trade, nomadic culture", size: "Strategic Indian Ocean coast" },
+        { name: "Eritrea", capital: "Asmara", highlights: "Art Deco architecture, Red Sea coast, Italian colonial heritage", size: "UNESCO Asmara" },
+        { name: "Djibouti", capital: "Djibouti City", highlights: "Lake Assal (lowest point in Africa), whale sharks, foreign military bases", size: "Maritime gateway" }
+    ];
+
+    $(document).ready(function() {
+        // Navigation
+        $('.nav-btn').on('click', function() {
+            const sectionId = $(this).data('section');
+            $('.nav-btn').removeClass('active');
+            $(this).addClass('active');
+            $('.section').removeClass('active');
+            $(`#${sectionId}-section`).addClass('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Render countries
+        function renderCountries() {
+            let html = '';
+            hornCountries.forEach(c => {
+                html += `
+                    <div class="card">
+                        <div class="card-content">
+                            <h3>🇪🇹 ${c.name}</h3>
+                            <p><strong>Capital:</strong> ${c.capital}</p>
+                            <p><strong>🌟 Highlights:</strong> ${c.highlights}</p>
+                            <p><strong>📍 Profile:</strong> ${c.size}</p>
+                        </div>
+                    </div>
+                `;
+            });
+            $('#countries-grid').html(html);
+        }
+        renderCountries();
+
+        // Inquiry form submission
+        $('#inquiry-form').on('submit', function(e) {
+            e.preventDefault();
+            const name = $('#inquiry-name').val();
+            const email = $('#inquiry-email').val();
+            if (!name || !email) {
+                $('#inquiry-message').html('<div class="message" style="background:#f8d7da;color:#721c24;">❌ Please fill in name and email.</div>');
+                return;
+            }
+            $('#inquiry-message').html('<div class="message success">✅ Inquiry sent! A Danakil tour specialist will contact you within 24 hours with availability, pricing, and safety briefing.</div>');
+            $('#inquiry-form')[0].reset();
+            setTimeout(() => $('#inquiry-message').html(''), 5000);
+        });
+    });
+</script>
+</body>
+</html>
